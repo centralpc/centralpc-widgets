@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-29T11:11:31.555Z",
+  "generated": "2026-11-30T04:01:58.468Z",
   "rating": 4.9,
   "total": 624,
   "placeId": "ChIJxXuZlsyzQkcRr3CD9AwFk7k",
   "summary": {
-    "text": "A vendégek visszatérően a gyorsaságot és a korrekt árazást emelik ki: reggel leadták a gépet, és délutánra elkészült. Több vélemény kiemeli a türelmes, tanácsadó hozzáállást is, sokan írják, hogy csak akkor kérnek pénzt, ha valóban szükség van valamilyen munkára. A tisztítás és pasztázás után a gépek halkabbak, hűvösebbek lettek, a laptopok pedig szinte újszerű állapotban kerültek vissza.",
-    "priceVariant": 0,
+    "text": "Az ügyfelek a gyors és türelmes kiszolgálást emelik ki, ahol a szakemberek tanácsokkal is segítik a gépek megfelelő állapotának megőrzését. A tisztítás és pasztázás hatására a laptopok halkabbak, hűvösebbek és újszerűbben működnek. A vélemények szerint a korrekt tájékoztatás mellett a belvárosban megszokottnál kedvezőbb óradíjat is érdemes kiemelni.",
+    "priceVariant": 1,
     "basedOn": 20,
     "en": "Customers highlight fast and reliable repairs: devices are often returned the same day, and faults are fixed at the first attempt or through persistent work. The patient, advisory approach particularly helps less experienced or older users, who receive clear explanations. After internal cleaning and thermal paste replacement, laptops run quieter, cooler and almost like new. Most reviews also praise the more favourable hourly rate than typically found in the city centre, and the honest, no-pressure advice."
   },
@@ -117,7 +117,7 @@
       "d": "2026-08-24T10:24:41.000Z",
       "t": "Külföldi vendég dicsérete",
       "x": "Great experience with this repair shop! The team was super helpful, friendly, and professional from start to finish. They did excellent work, explained everything clearly, and made the whole process easy. Really happy with the quality of the repair and the service. Highly recommend them!",
-      "xe": "Great experience with this repair shop! The team was super helpful, friendly, and professional from start to finish. They did excellent work, explained everything clearly, and made the whole process easy. Really happy with the quality of the repair and the service. Highly recommend them!",
+      "xe": "",
       "te": "Smooth help in English"
     },
     {
