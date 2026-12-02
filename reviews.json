@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-01T11:11:44.360Z",
+  "generated": "2026-12-02T04:00:31.458Z",
   "rating": 4.9,
   "total": 624,
   "placeId": "ChIJxXuZlsyzQkcRr3CD9AwFk7k",
   "summary": {
-    "text": "A véleményekben visszatérő motívum, hogy a szerviz gyorsan dolgozik: több gép már ugyanazon a napon elkészült, és a legtöbb hiba a helyszínen kiderült. Az ügyfelek kiemelik a türelmes, tanácsadó hozzáállást, a szakemberek a hozzá nem értő vendégeknek is érthetően elmagyarázzák a hiba okát és a lehetőségeket. A tisztítás és pasztázás után a gépek halkabbak, hűvösebbek lettek, és a vendégek külön méltatják az ár-érték arányt. A vélemények többsége ajánlja a szervizt ismerősöknek is, és néhányan a díjmentes tanácsadást is hangsúlyozzák.",
-    "priceVariant": 2,
+    "text": "A véleményekben az ügyfelek egyöntetűen a gyorsaságot emelik ki: a legtöbb esetben már ugyanazon a napon kész volt a javítás, a tisztítás és a pasztázás. Kiemelik a türelmes, tanácsadó hozzáállást, amellyel a szakemberek a hozzá nem értő vendégeknek is érthetően elmagyarázták a hibát és a lehetőségeket. Többen megjegyzik, hogy a tisztítás és pasztázás után a gép halkabb, hűvösebb és gyorsabb lett, szinte újszerű állapotban tért vissza. A vendégek külön méltatják a barátságos óradíjat és az őszinte, nem tukmáló hozzáállást.",
+    "priceVariant": 4,
     "basedOn": 20,
-    "en": "Reviews repeatedly highlight how fast the shop works: several machines were finished on the same day, and most faults were identified on the spot. Customers praise the patient, advisory attitude, as the staff explain the cause of the fault and the options in a way non-technical visitors can understand. After cleaning and thermal paste work the machines run quieter and cooler, and clients especially value the price-to-value ratio. Most reviewers recommend the shop to friends too, and several mention the free advice."
+    "en": "Reviewers unanimously highlight speed: in most cases the repair, cleaning and thermal paste work was finished the same day. They praise the patient, advisory attitude with which the staff explained the fault and the options clearly even to customers with little technical knowledge. Several note that after the cleaning and thermal paste service the machine became quieter, cooler and faster, returning in almost like-new condition. Customers especially appreciate the friendly hourly rate and the honest, non-pushy approach."
   },
   "reviews": [
     {
@@ -117,7 +117,7 @@
       "d": "2026-08-24T10:24:41.000Z",
       "t": "Külföldi vendég dicsérete",
       "x": "Great experience with this repair shop! The team was super helpful, friendly, and professional from start to finish. They did excellent work, explained everything clearly, and made the whole process easy. Really happy with the quality of the repair and the service. Highly recommend them!",
-      "xe": "Great experience with this repair shop! The team was super helpful, friendly and professional from start to finish. They did excellent work, explained everything clearly and made the whole process easy. Really happy with the quality of the repair and the service. Highly recommend them!",
+      "xe": "",
       "te": "Smooth help in English"
     },
     {
