@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-02T11:10:40.891Z",
+  "generated": "2026-12-03T04:01:16.372Z",
   "rating": 4.9,
   "total": 624,
   "placeId": "ChIJxXuZlsyzQkcRr3CD9AwFk7k",
   "summary": {
-    "text": "A vélemények szerint a szervizben a gyorsaság és a türelmes, tanácsadó hozzáállás jellemző: az ügyfeleket minden esetben készségesen eligazítják, és a tisztítás-pasztázás után a gépek érezhetően hűvösebbek és halkabbak lesznek. Több vendég kiemelte, hogy nem tukmálnak rájuk semmit, és csak a valóban szükséges munkáért kérnek pénzt. Sokan az ár-érték arányt is méltatták, és szívből ajánlják az üzletet. Külön dicséretet kapott az idősebb, kevésbé rutinos ügyfelekkel szembeni türelem is.",
-    "priceVariant": 2,
+    "text": "A vélemények visszatérő eleme a gyorsaság: több ügyfél is beszámol arról, hogy a munka még azon a napon elkészült. Az ügyfelek kiemelik a türelmes, tanácsadó hozzáállást, a részletes magyarázatokat és a nem tukmáló kiszolgálást. A tisztítás és pasztázás hatását többen is érzékelhetően tapasztalták: halkabb, hűvösebb gép, szabad tárhely és újszerű állapot. A vélemények külön méltatják a korrekt árazást, az őszinte hozzáállást és a díjmentesen adott tanácsokat.",
+    "priceVariant": 0,
     "basedOn": 20,
-    "en": "According to the reviews, speed and a patient, advisory attitude define this service: customers are always guided helpfully, and after cleaning and thermal paste replacement the machines run noticeably cooler and quieter. Several guests highlighted that nothing is pushed on them and that they are only charged for work that is genuinely needed. Many also praised the value for money and wholeheartedly recommend the shop. Patience with older, less experienced customers received special praise as well."
+    "en": "Recurring themes in the reviews are speed and patience: several customers report that the work was finished on the same day. Clients highlight the patient, advisory attitude, the clear explanations and a service that never pushes anything. Many of them noticed the effect of cleaning and thermal paste work: a quieter, cooler machine, freed-up storage and a like-new condition. The reviews especially praise the fair pricing, the honest approach and the free advice."
   },
   "reviews": [
     {
@@ -117,7 +117,7 @@
       "d": "2026-08-24T10:24:41.000Z",
       "t": "Külföldi vendég dicsérete",
       "x": "Great experience with this repair shop! The team was super helpful, friendly, and professional from start to finish. They did excellent work, explained everything clearly, and made the whole process easy. Really happy with the quality of the repair and the service. Highly recommend them!",
-      "xe": "",
+      "xe": "Great experience with this repair shop! The team was super helpful, friendly, and professional from start to finish. They did excellent work, explained everything clearly, and made the whole process easy. Really happy with the quality of the repair and the service. Highly recommend them!",
       "te": "Smooth help in English"
     },
     {
