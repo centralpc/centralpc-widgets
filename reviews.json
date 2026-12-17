@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-17T04:00:49.449Z",
+  "generated": "2026-12-17T11:11:08.081Z",
   "rating": 4.9,
   "total": 625,
   "placeId": "ChIJxXuZlsyzQkcRr3CD9AwFk7k",
   "summary": {
-    "text": "A vélemények kiemelik a gyors munkát: több ügyfél szerint a hibát vagy a gépet ugyanazon a napon megoldották, sőt ki is adták. Visszatérő motívum a türelmes, tanácsadó hozzáállás, amivel a kevésbé tapasztalt vendégeket is végigkísérték. Többen külön említik a tisztítás és pasztázás hatását: a gép halkabb, kevésbé melegszik, szinte újszerű állapotba került. Több értékelő méltatta a barátságos óradíjat.",
-    "priceVariant": 4,
+    "text": "A véleményekben visszatérően a gyorsaság és a korrekt árazást hangsúlyozása jelenik meg: több ügyfél írja, hogy a gépet reggel leadta, és délutánra elkészült a javítás vagy a tisztítás. Több beszámoló kiemeli a türelmes, tanácsadó hozzáállást is, hiszen a kevésbé járatos vendégeket is végig segítették a választásban és a kérdéseik megválaszolásában. A tisztítás és pasztázás hatása visszatérő téma: a gépek halkabbak lettek, hűvösebbek futnak, a laptopok pedig szinte újszerű állapotban kerültek vissza. Többen említik azt is, hogy csak akkor kérnek pénzt, ha valóban szükség van munkára.",
+    "priceVariant": 0,
     "basedOn": 20,
-    "en": "The reviews highlight fast work: according to several customers the fault or the machine was sorted out and even handed back on the same day. A recurring theme is the patient, advisory attitude with which even less experienced visitors were guided throughout. Several people mention separately the effect of cleaning and thermal paste: the machine became quieter, runs cooler and returned in near-new condition. Multiple reviewers praised the friendly hourly rate."
+    "en": "The reviews repeatedly highlight speed and fair pricing: several customers mention dropping off their machine in the morning and the repair or cleaning being finished by the afternoon. Many accounts emphasise the patient, advisory approach, as even less experienced visitors were guided throughout the choice and had their questions answered. The effect of cleaning and thermal paste is another recurring theme: the machines became quieter, run cooler, and the laptops were returned in a nearly brand-new condition. Several reviewers also mention that money is only asked for when work is genuinely needed."
   },
   "reviews": [
     {
@@ -195,7 +195,7 @@
       "a": "https://raw.githubusercontent.com/centralpc/centralpc-widgets/main/avatars/d499a7eb6c34.png",
       "s": 5,
       "d": "2026-01-27T09:50:13.241Z",
-      "t": "Reggeli tisztítás délutánra kész",
+      "t": "Túlmelegedés és tisztítás",
       "x": "Szupergyors és profi kiszolgálás! Reggel bevittem a laptopom, délutánra már készen is volt a tisztítás és a pasztázás, és csak 8000 ezer Ft volt. A gép újra halk és gyors. Csak ajánlani tudom!",
       "xe": "Super-fast and professional service! I dropped off my laptop in the morning and by the afternoon the cleaning and thermal paste work was done, for only 8,000 HUF. The machine is quiet and fast again. I can only recommend them!",
       "te": "Morning drop-off, ready by afternoon"
