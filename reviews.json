@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-16T11:11:31.891Z",
+  "generated": "2026-12-17T04:00:49.449Z",
   "rating": 4.9,
   "total": 625,
   "placeId": "ChIJxXuZlsyzQkcRr3CD9AwFk7k",
   "summary": {
-    "text": "Az ügyfelek visszatérően a gyorsaságot emelik ki: több gépet még ugyanazon a napon átadtak. Több vélemény kiemeli a türelmes, tanácsadó hozzáállást is, sokan írják, hogy csak akkor kérnek pénzt, ha valóban szükség van valamilyen munkára. A tisztítás és pasztázás után a gépek halkabbak, hűvösebbek lettek, a laptopok pedig szinte újszerű állapotban kerültek vissza. A vélemények egyúttal a rejtett költségek nélküli, kiszámítható árazást dicsérik.",
-    "priceVariant": 3,
+    "text": "A vélemények kiemelik a gyors munkát: több ügyfél szerint a hibát vagy a gépet ugyanazon a napon megoldották, sőt ki is adták. Visszatérő motívum a türelmes, tanácsadó hozzáállás, amivel a kevésbé tapasztalt vendégeket is végigkísérték. Többen külön említik a tisztítás és pasztázás hatását: a gép halkabb, kevésbé melegszik, szinte újszerű állapotba került. Több értékelő méltatta a barátságos óradíjat.",
+    "priceVariant": 4,
     "basedOn": 20,
-    "en": "Customers repeatedly highlight speed: several machines were handed over on the same day. Many reviews also praise the patient, advisory attitude, and several note that they only ask for payment when some work is genuinely needed. After cleaning and repasting the machines became quieter and cooler, and the laptops came back in near-new condition. The reviews also praise the predictable pricing with no hidden costs."
+    "en": "The reviews highlight fast work: according to several customers the fault or the machine was sorted out and even handed back on the same day. A recurring theme is the patient, advisory attitude with which even less experienced visitors were guided throughout. Several people mention separately the effect of cleaning and thermal paste: the machine became quieter, runs cooler and returned in near-new condition. Multiple reviewers praised the friendly hourly rate."
   },
   "reviews": [
     {
@@ -55,7 +55,7 @@
       "a": "https://raw.githubusercontent.com/centralpc/centralpc-widgets/main/avatars/4e5c8516797b.png",
       "s": 5,
       "d": "2026-11-10T19:18:50.000Z",
-      "t": "Pasztázás hasznos tanácsokkal",
+      "t": "Pasztázás segítő tanácsokkal",
       "x": "Tegnap vittem el a PCmet takarításra és pasztázásra.Tökéletes választás volt, kedvesek, segítőkészek, segítséggel, tanácsokkal láttak el, hogy majd mit kéne cserélni a gépben hogy jó maradjon.\nMaximálisan ajánlom mindenkinek!",
       "xe": "I took my PC in for cleaning and thermal paste yesterday. It was the perfect choice: friendly, helpful people who also gave me advice on what would need replacing in the machine to keep it in good shape. I highly recommend them to everyone!",
       "te": "Cleaning and thermal paste"
@@ -75,7 +75,7 @@
       "a": "https://raw.githubusercontent.com/centralpc/centralpc-widgets/main/avatars/bc2506b3118f.png",
       "s": 5,
       "d": "2026-10-21T11:04:34.000Z",
-      "t": "Gyorsan és professzionálisan kezelték",
+      "t": "Gyorsan és profin kezelték",
       "x": "Gyorsan és professzionálisan kezelték a problémámat és bőven elláttak tanácsokkal annak megoldásához. Nem tukmáltak rám semmilyen terméket vagy szolgáltatást. Saját korábbi tapasztalataim szerint normális órabérért dolgoznak. Nagyon tudom ajánlani mindenkinek.",
       "xe": "They handled my problem quickly and professionally and gave me plenty of advice on how to solve it. They did not push any product or service on me. Based on my earlier experience, they work for a fair hourly rate. I can highly recommend them to everyone.",
       "te": "Professional advice, fair rate"
