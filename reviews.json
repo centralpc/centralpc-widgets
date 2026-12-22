@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-22T04:00:43.415Z",
+  "generated": "2026-12-22T11:11:11.035Z",
   "rating": 4.9,
   "total": 625,
   "placeId": "ChIJxXuZlsyzQkcRr3CD9AwFk7k",
   "summary": {
-    "text": "A vendégek visszatérően a gyorsaságot és a belvárosban megszokottnál kedvezőbb óradíjat emelik ki: reggel leadták a gépet, és délutánra elkészült. Több vélemény kiemeli a türelmes, tanácsadó hozzáállást is, sokan írják, hogy csak akkor kérnek pénzt, ha valóban szükség van valamilyen munkára. A tisztítás és pasztázás után a gépek halkabbak, hűvösebbek lettek, a laptopok pedig szinte újszerű állapotban kerültek vissza.",
-    "priceVariant": 1,
+    "text": "A visszatérő vendégek gyakran a gyorsaságot és a rejtett költségek nélküli, kiszámítható árazást emelik ki: a gépet reggel adták le, és délutánra már készen volt. Több vélemény kiemeli a türelmes, tanácsadó hozzáállást, és sokan írják, hogy csak akkor kérnek pénzt, ha valóban szükség van valamilyen munkára. A tisztítás és pasztázás után a gépek halkabbak, hűvösebbek lettek, a laptopok pedig szinte újszerű állapotban kerültek vissza.",
+    "priceVariant": 3,
     "basedOn": 20,
-    "en": "Customers repeatedly point to speed and the hourly rate, which is more favourable than usual in the city centre: the machine was dropped off in the morning and ready by the afternoon. Several reviews highlight the patient, advisory attitude as well, and many write that they only ask for money when some work is genuinely needed. After the cleaning and thermal paste, the computers became quieter and cooler, and the laptops came back in almost like-new condition."
+    "en": "Returning customers often highlight speed and predictable pricing with no hidden costs: the machine was dropped off in the morning and was ready by the afternoon. Several reviews emphasize the patient, advisory attitude, and many write that they only ask for money when some work is genuinely needed. After the cleaning and thermal paste, the computers became quieter and cooler, and the laptops came back in almost like-new condition."
   },
   "reviews": [
     {
@@ -82,9 +82,9 @@
     },
     {
       "n": "Eva",
-      "a": "https://raw.githubusercontent.com/centralpc/centralpc-widgets/main/avatars/e47c3bc5d2c6.png",
+      "a": "https://raw.githubusercontent.com/centralpc/centralpc-widgets/main/avatars/65e3ae024a31.png",
       "s": 5,
-      "d": "2026-09-30T12:10:53.000Z",
+      "d": "2026-09-30T12:10:53.069Z",
       "t": "Újszerű állapot pasztázás után",
       "x": "Nagyon elégedett vagyok a szolgáltatással! A laptopomat kívül-belül alaposan megtisztították, új hővezető pasztát is kapott, és most úgy néz ki, mintha új lenne. Azóta már nem melegszik túl. Az ár-érték arány kifogástalan. Csak ajánlani tudom a PC Direkt üzletet, és biztosan másoknak is ajánlani fogom!",
       "xe": "I am very happy with the service! They cleaned my laptop thoroughly inside and out, it received new thermal paste, and now it looks like new. It no longer overheats. The value for money is impeccable. I can only recommend the PC Direkt shop, and I will certainly recommend it to others too!",
