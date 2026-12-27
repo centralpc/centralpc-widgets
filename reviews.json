@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-26T11:10:32.934Z",
+  "generated": "2026-12-27T04:00:39.179Z",
   "rating": 4.9,
-  "total": 628,
+  "total": 627,
   "placeId": "ChIJxXuZlsyzQkcRr3CD9AwFk7k",
   "summary": {
-    "text": "Az ügyfelek visszatérően kiemelik, milyen gyors és pontos a munkavégzés, legyen szó diagnosztikáról, merevlemez cseréről vagy laptop tisztításról. Többen kiemelik a türelmes, tanácsadó hozzáállást: a szakemberek minden kérdésre érthetően válaszolnak, és segítenek a hozzá nem értő látogatóknak is. A tisztítás és a hővezető paszta cseréje után a gépek sokkal halkabbak és hűvösebbek lettek, több esetben újra gyorsan futnak. A beszámolók szerint az árazás különösen kedvező, az ügyfelek többsége kiemeli a barátságos óradíjat.",
-    "priceVariant": 4,
+    "text": "Az ügyfelek a gyorsaságot és a precíz munkát emelik ki elsősorban: a vélemények szerint a hibák egy napon belül, akár pár óra alatt megoldódnak. Többen hangsúlyozzák a türelmes, mindent részletesen elmagyarázó tanácsadást, amit nyugdíjasként és hozzá nem értőként is kiemelnek. A tisztítás és pasztázás után a gépek halkabbak, hűvösebbek és gyorsabbak lettek, és sokan értékelik a rejtett költségek nélküli, kiszámítható árazást. A vélemények egységesen ajánlják a szervizt.",
+    "priceVariant": 3,
     "basedOn": 21,
-    "en": "Customers repeatedly praise how fast and accurate the work is, whether it involves diagnostics, a hard drive replacement or laptop cleaning. Several reviews highlight the patient, advisory attitude: the technicians answer every question in an understandable way and help visitors who know little about computers. After cleaning and thermal paste replacement, the machines became much quieter and cooler, and in several cases fast again. According to the reviews the pricing is particularly favourable, most customers highlight the friendly hourly rate."
+    "en": "Customers notably emphasise speed and precise work: according to the reviews, faults are resolved within a single day, sometimes within a few hours. Many highlight the patient, advisory approach, with everything explained in detail, which is appreciated both by pensioners and by customers who are not tech-savvy. After cleaning and thermal paste replacement the machines became quieter, cooler and faster, and many value the predictable pricing without hidden costs. The reviews unanimously recommend the service."
   },
   "reviews": [
     {
@@ -205,7 +205,7 @@
       "a": "https://raw.githubusercontent.com/centralpc/centralpc-widgets/main/avatars/d499a7eb6c34.png",
       "s": 5,
       "d": "2026-01-27T09:50:13.241Z",
-      "t": "Túlmelegedés és tisztítás",
+      "t": "Tisztítás és pasztázás",
       "x": "Szupergyors és profi kiszolgálás! Reggel bevittem a laptopom, délutánra már készen is volt a tisztítás és a pasztázás, és csak 8000 ezer Ft volt. A gép újra halk és gyors. Csak ajánlani tudom!",
       "xe": "Super-fast and professional service! I dropped off my laptop in the morning and by the afternoon the cleaning and thermal paste work was done, for only 8,000 HUF. The machine is quiet and fast again. I can only recommend them!",
       "te": "Morning drop-off, ready by afternoon"
