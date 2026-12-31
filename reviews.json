@@ -1,15 +1,25 @@
 {
-  "generated": "2026-12-31T04:00:43.801Z",
+  "generated": "2026-12-31T11:10:30.125Z",
   "rating": 4.9,
   "total": 628,
   "placeId": "ChIJxXuZlsyzQkcRr3CD9AwFk7k",
   "summary": {
-    "text": "Az ügyfelek kiemelik a gyorsaságot: a munkák többsége rövid időn belül, gyakran már aznap elkészül. A vélemények a türelmes, tanácsadó hozzáállást és a részletes, érthető magyarázatokat dicsérik. A tisztítás és pasztázás hatása látható: a gépek halkabbak, hűvösebbek, gyorsabbak és újszerű állapotúak lesznek. Többen kiemelik a korrekt árazást, az őszinteséget és a díjmentes tanácsokat.",
+    "text": "A vélemények kiemelik a gyorsaságot és a türelmes, tanácsadó hozzáállást: az ügyfelek szerint minden kérdésre válaszoltak, és a gépet mindig azon a napon adták vissza. A tisztítás és a pasztázás hatását is többen dicsérik, a laptop halkabb és hűvösebb lett, mintha új lenne. Az ügyfelek külön kiemelik a korrekt árazást, mert a munka előtt tájékoztatták őket a költségekről.",
     "priceVariant": 0,
-    "basedOn": 21,
-    "en": "Customers highlight the speed: most jobs are finished within a short time, often on the same day. The reviews praise the patient, advisory attitude and the detailed, easy-to-understand explanations. The effect of cleaning and repasting is clear: the machines become quieter, cooler and faster, and look like new again. Several people mention the fair pricing, honesty and free advice."
+    "basedOn": 22,
+    "en": "The reviews highlight speed and the patient, advisory attitude: customers say every question was answered and the machine was always handed back the same day. Several also praise the effect of cleaning and repasting, the laptop became quieter and cooler, as if new. Customers particularly single out the correct pricing, because they were informed about the costs before the work."
   },
   "reviews": [
+    {
+      "n": "Melinda Hrabovszki",
+      "a": "https://raw.githubusercontent.com/centralpc/centralpc-widgets/main/avatars/aaca9d397a3a.png",
+      "s": 5,
+      "d": "2026-12-30T11:53:34.000Z",
+      "t": "Gyors és korrekt segítség",
+      "x": "Hálás köszönet a korrekt, gyors és profi segítségért. Mindenkinek csak ajánlani tudom ezt a céget. 😊",
+      "xe": "Thank you for the correct, fast and professional help. I can only recommend this company to everyone. 😊",
+      "te": "Fast and correct help"
+    },
     {
       "n": "Hallósy Eszter",
       "a": "https://raw.githubusercontent.com/centralpc/centralpc-widgets/main/avatars/dcbf92231a5f.png",
